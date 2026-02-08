@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Davi Rio
+# Hi, I'm Davi Rio
 
 Automation Engineer and Full Stack Developer focused on
 industrial systems, cloud integration and end-to-end software solutions.
